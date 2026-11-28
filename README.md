@@ -12,6 +12,10 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue">
 </p>
 
+<p align="center">
+  🌐 <b><a href="https://darshanrmahajan001-cmd.github.io/sanitary-pad-vending-machine/website/">View the live project website</a></b>
+</p>
+
 ---
 
 ## Table of Contents
@@ -52,8 +56,8 @@ a **coin acceptor, controller, SMPS and three spiral-coil dispensers**, and a
 > Developed as a Makerspace project (Group 31). Original team website:
 > <https://mayuriw603-maker.github.io/Sanitary-Pad-Vending-Machine/>
 
-🌐 **Interactive documentation website** (includes a dispense simulator) is in
-[`website/`](website/). Open [`website/index.html`](website/index.html) in a browser.
+🌐 **Interactive documentation website** (includes a dispense simulator):
+**<https://darshanrmahajan001-cmd.github.io/sanitary-pad-vending-machine/website/>**. The source is in [`website/`](website/).
 
 <p align="center">
   <img src="media/images/architecture/project-poster.jpg" width="640" alt="Sanitary Pad Vending Machine project poster">

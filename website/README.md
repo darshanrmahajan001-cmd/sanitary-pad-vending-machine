@@ -21,6 +21,5 @@ team's original repository as attribution.
 ## Viewing
 
 - **Locally:** open `index.html` in any modern browser. It has no build step and no external dependencies.
-- **GitHub Pages:** enable Pages for this repository (branch `main`, folder `/`). The
-  site will then be at `https://<user>.github.io/sanitary-pad-vending-machine/website/`.
-  Note: GitHub Pages for private repositories needs a paid plan.
+- **Live (GitHub Pages):** <https://darshanrmahajan001-cmd.github.io/sanitary-pad-vending-machine/website/>. It is published from branch `main`, folder `/`,
+  and redeploys automatically on every push to `main`.
